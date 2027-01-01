@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一个网站</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+      background: #f6f8fb;
+      color: #1f2937;
+    }
+    .card {
+      width: 100%;
+      max-width: 380px;
+      padding: 40px 32px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 12px; font-size: 22px; font-weight: 500; }
+    p { margin: 0 0 28px; font-size: 14px; line-height: 1.7; color: #6b7280; }
+    button {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #ffffff;
+      background: #2563eb;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    .tip { margin-top: 20px; margin-bottom: 0; font-size: 12px; color: #9ca3af; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>你好，这是我的第一个网站</h1>
+    <p>由 GitHub 托管，改一行代码就能自动发布上线。</p>
+    <button id="login" type="button">登录</button>
+    <p class="tip">蓝色按钮就是下一步练习要改的地方</p>
+  </main>
+  <script>
+    document.getElementById('login').addEventListener('click', function () {
+      alert('这里以后可以放真正的登录功能');
+    });
+  </script>
+</body>
+</html>
