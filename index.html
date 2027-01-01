@@ -16,7 +16,9 @@
       background: #f6f8fb;
       color: #1f2937;
     }
-    .card {
+    nav { margin-bottom: 20px; font-size: 13px; }
+  nav a { color: #16a34a; text-decoration: none; }
+  .card {
       width: 100%;
       max-width: 380px;
       padding: 40px 32px;
@@ -45,11 +47,12 @@
 </head>
 <body>
   <main class="card">
+    <nav><a href="about.html">关于本站</a></nav>
     <h1>你好，这是我的第一个网站</h1>
     <p>由 GitHub 托管，改一行代码就能自动发布上线。</p>
     <p class="welcome">欢迎来到我的小站，这里记录每一次动手实践。</p>
     <button id="login" type="button">登录</button>
-    <p class="tip">绿色按钮 + 欢迎语：方案 B 已上线</p>
+    <p class="tip">已加关于页导航：方案 C 已上线</p>
   </main>
   <script>
     document.getElementById('login').addEventListener('click', function () {
